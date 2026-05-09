@@ -67,6 +67,9 @@ dependencies {
     // 🔥 ВОТ ЭТА СТРОКА ПОДКЛЮЧАЕТ НАШУ AAR БИБЛИОТЕКУ
     implementation(files("libs/olcrtc.aar"))
 
+    // 🔥 tun2socks для маршрутизации всего трафика через VPN
+    implementation("com.github.xjasonlyu.tun2socks:core:2.1.10")
+
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)

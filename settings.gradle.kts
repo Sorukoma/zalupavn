@@ -9,7 +9,8 @@ pluginManagement {
         }
         mavenCentral()
         gradlePluginPortal()
-
+        // 🔥 Репозиторий для tun2socks (JitPack)
+        maven { url = uri("https://jitpack.io") }
     }
 }
 dependencyResolutionManagement {
@@ -18,6 +19,8 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         flatDir { dirs("libs") }
+        // 🔥 Репозиторий для tun2socks (JitPack)
+        maven { url = uri("https://jitpack.io") }
     }
 
 }

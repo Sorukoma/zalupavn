@@ -48,12 +48,20 @@
             android:maxLength="64"
             android:layout_marginBottom="16dp" />
 
-        <!-- Кнопка Запустить -->
+        <!-- Кнопка Запустить (SOCKS режим) -->
         <Button
             android:id="@+id/btnStart"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Запустить туннель"
+            android:text="Запустить SOCKS (только приложение)"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Кнопка Запустить VPN (все приложения) -->
+        <Button
+            android:id="@+id/btnStartVpn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Запустить VPN (все приложения)"
             android:layout_marginBottom="8dp" />
 
         <!-- Кнопка Остановить -->
