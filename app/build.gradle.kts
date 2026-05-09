@@ -66,7 +66,8 @@ android {
 dependencies {
     // 🔥 ВОТ ЭТА СТРОКА ПОДКЛЮЧАЕТ НАШУ AAR БИБЛИОТЕКУ
     implementation(files("libs/olcrtc.aar"))
-
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)

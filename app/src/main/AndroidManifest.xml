@@ -7,9 +7,9 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-
-    <!-- Для VpnService (если будешь делать полноценный VPN-режим) -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- 🔥 BIND_VPN_SERVICE - не запрашивается, но должен быть в сервисе -->
 
     <application
         android:allowBackup="true"
@@ -35,12 +35,20 @@
             </intent-filter>
         </activity>
 
-        <!-- 🔥 СЕРВИС ТУННЕЛЯ - ОБЯЗАТЕЛЬНО ДОБАВИТЬ -->
+        <!-- 🔥 СЕРВИС - ИСПРАВЛЕННАЯ ВЕРСИЯ -->
         <service
             android:name=".OLCRTCService"
             android:enabled="true"
             android:exported="false"
-            android:foregroundServiceType="specialUse">
+            android:permission="android.permission.BIND_VPN_SERVICE"
+            android:foregroundServiceType="specialUse"
+            tools:ignore="ProtectedPermissions">
+
+            <!-- Intent filter для VpnService - КРИТИЧЕСКИ ВАЖНО -->
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+
             <!-- Для Android 14+ -->
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"

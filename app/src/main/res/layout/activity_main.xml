@@ -48,6 +48,15 @@
             android:maxLength="64"
             android:layout_marginBottom="16dp" />
 
+        <!-- 🔥 РАЗДЕЛИТЕЛЬ: Обычный режим -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔌 SOCKS5 Режим (приложения с прокси)"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
         <!-- Кнопка Запустить -->
         <Button
             android:id="@+id/btnStart"
@@ -70,6 +79,43 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Проверить соединение"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 🔥 РАЗДЕЛИТЕЛЬ: VPN Режим -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔐 VPN Режим (ВСЕ приложения)"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#FF0000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 🔥 Кнопка Запустить VPN -->
+        <Button
+            android:id="@+id/btnStartVPN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Запустить VPN (TUN)"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 🔥 Кнопка Остановить VPN -->
+        <Button
+            android:id="@+id/btnStopVPN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Остановить VPN (TUN)"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"
             android:layout_marginBottom="16dp" />
 
         <!-- Лог -->
