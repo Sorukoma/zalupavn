@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/go-mobile-lib/olcrtc" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/go-mobile-lib/olcrtc/internal/transport/videochannel/gr" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/go-mobile-lib/temp_tun2socks" vcs="Git" />
+  </component>
+</project>
