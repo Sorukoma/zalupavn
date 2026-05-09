@@ -68,8 +68,8 @@ dependencies {
     implementation(files("libs/olcrtc.aar"))
 
     // 🔥 tun2socks для маршрутизации всего трафика через VPN
-    // Версия должна иметь префикс 'v' для JitPack, либо используем коммит
-    implementation("com.github.xjasonlyu.tun2socks:core:v2.1.10")
+    // Пробуем версию без префикса 'v', так как JitPack иногда требует именно такой формат
+    implementation("com.github.xjasonlyu.tun2socks:core:2.1.10")
 
 
     implementation(libs.androidx.core.ktx)
