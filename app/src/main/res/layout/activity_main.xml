@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Статус -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ожидание"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Поле roomID -->
+        <EditText
+            android:id="@+id/etRoomId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Room ID"
+            android:inputType="text"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Поле clientID -->
+        <EditText
+            android:id="@+id/etClientId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Client ID"
+            android:inputType="text"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Поле keyHex -->
+        <EditText
+            android:id="@+id/etKeyHex"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Key (64 hex symbols)"
+            android:inputType="textNoSuggestions"
+            android:maxLength="64"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Кнопка Запустить -->
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Запустить туннель"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Кнопка Остановить -->
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Остановить"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Кнопка Проверить -->
+        <Button
+            android:id="@+id/btnCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Проверить соединение"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Лог -->
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#f0f0f0"
+            android:padding="8dp"
+            android:text="Лог:"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:scrollbars="vertical"
+            android:maxLines="10" />
+
+    </LinearLayout>
+</ScrollView>
